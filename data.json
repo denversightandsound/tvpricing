@@ -1,5 +1,5 @@
 {
-"checked": "Nov 23, 2026",
+"checked": "Nov 30, 2026",
 "tvs": [
 {
 "brand": "Sony",
@@ -652,8 +652,8 @@
 "size": 100,
 "tech": "Mini-LED",
 "series": "QN80H Neo QLED (2026)",
-"bb": 4499.99,
-"ours": 4299.99,
+"bb": 4299.99,
+"ours": 4099.99,
 "img": "QN75QN80HAFXZA_006_Front2_Titan-Black_1600x1200",
 "details": [
 "Neo QLED with Quantum Mini LED full-array backlight",
@@ -684,8 +684,8 @@
 "size": 48,
 "tech": "OLED",
 "series": "S85H OLED (2026)",
-"bb": 799.99,
-"ours": 774.99,
+"bb": 697.99,
+"ours": 697.99,
 "img": "QN65S85HAEXZA_006_Front2_Graphite_Black",
 "details": [
 "Samsung OLED with self-lit pixels for deep contrast",
@@ -700,8 +700,8 @@
 "size": 48,
 "tech": "OLED",
 "series": "S90H OLED (2026)",
-"bb": 999.99,
-"ours": 974.99,
+"bb": 947.99,
+"ours": 947.99,
 "img": "QN42S90HAEXZA_006_Front2_Graphite_Black",
 "details": [
 "Samsung OLED with Glare Free technology",
@@ -892,8 +892,8 @@
 "size": 77,
 "tech": "OLED",
 "series": "S85H OLED (2026)",
-"bb": 1799.99,
-"ours": 1749.99,
+"bb": 1497.99,
+"ours": 1497.99,
 "img": "QN65S85HAEXZA_006_Front2_Graphite_Black",
 "details": [
 "Samsung OLED with self-lit pixels for deep contrast",
@@ -1020,8 +1020,8 @@
 "size": 50,
 "tech": "Mini-LED",
 "series": "QM6K QD-Mini LED",
-"bb": 429.99,
-"ours": 429.99,
+"bb": 399.99,
+"ours": 399.99,
 "img": "QM6K",
 "details": [
 "QD-Mini LED with full-array local dimming",
@@ -1037,8 +1037,8 @@
 "size": 55,
 "tech": "Mini-LED",
 "series": "QM6K QD-Mini LED",
-"bb": 479.99,
-"ours": 479.99,
+"bb": 449.99,
+"ours": 449.99,
 "img": "QM6K",
 "details": [
 "QD-Mini LED with full-array local dimming",
@@ -1088,8 +1088,8 @@
 "size": 65,
 "tech": "Mini-LED",
 "series": "QM7L SQD-Mini LED (2026)",
-"bb": 849.99,
-"ours": 849.99,
+"bb": 797.99,
+"ours": 797.99,
 "img": "QM7L",
 "details": [
 "TCL SQD-Mini LED (2026) with precise local dimming",
@@ -1105,8 +1105,8 @@
 "size": 75,
 "tech": "Mini-LED",
 "series": "QM7L SQD-Mini LED (2026)",
-"bb": 1199.99,
-"ours": 1199.99,
+"bb": 1097.99,
+"ours": 1097.99,
 "img": "QM7L",
 "details": [
 "TCL SQD-Mini LED (2026) with precise local dimming",
@@ -1268,8 +1268,8 @@
 "size": 85,
 "tech": "Mini-LED",
 "series": "M80H Mini LED (2026)",
-"bb": 1099.99,
-"ours": 1074.99,
+"bb": 999.99,
+"ours": 999.99,
 "img": "M80H",
 "details": [
 "4K Mini LED with brighter, deeper picture",
@@ -2158,8 +2158,8 @@
 "size": 55,
 "tech": "Art",
 "series": "The Frame",
-"bb": 899.99,
-"ours": 874.99,
+"bb": 781.99,
+"ours": 781.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2209,8 +2209,8 @@
 "size": 65,
 "tech": "Art",
 "series": "The Frame Pro (Neo QLED, 2026)",
-"bb": 1499.99,
-"ours": 1449.99,
+"bb": 1421.99,
+"ours": 1396.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2613,8 +2613,8 @@
 "size": 75,
 "tech": "RGB",
 "series": "Micro RGB R85H (2026)",
-"bb": 1699.99,
-"ours": 1649.99,
+"bb": 1499.99,
+"ours": 1499.99,
 "img": "MRN115MR95F",
 "details": [
 "Samsung Micro RGB: separate red, green and blue micro LEDs light the screen",
