@@ -2679,6 +2679,23 @@
 "bb": 3998.95,
 "ours": 3798.95,
 "src": "SunBrite"
+},
+{
+"brand": "Samsung",
+"model": "QN50LS03FA",
+"size": 50,
+"tech": "Art",
+"series": "The Frame LS03F (2025)",
+"bb": 679.99,
+"ours": 679.99,
+"img": "LS03",
+"details": [
+"Samsung The Frame: looks like framed art when off",
+"Art Mode with a rotating art collection",
+"Anti-reflection matte display",
+"Customizable bezels (sold separately)",
+"Samsung Vision AI with Tizen"
+]
 }
 ]
 }
