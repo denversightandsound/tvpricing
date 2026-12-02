@@ -403,7 +403,7 @@
 "tech": "Mini-LED",
 "series": "X11L SQD-Mini LED (2026)",
 "bb": 2999.99,
-"ours": 2899.99,
+"ours": 2974.99,
 "img": "75X11L",
 "details": [
 "TCL's flagship SQD-Mini LED",
@@ -473,7 +473,7 @@
 "tech": "OLED",
 "series": "OLED evo C6 (2026)",
 "bb": 899.99,
-"ours": 874.99,
+"ours": 899.99,
 "img": "OLED83C6",
 "details": [
 "LG OLED evo C6: over 8.3 million self-lit pixels",
@@ -545,7 +545,7 @@
 "tech": "OLED",
 "series": "OLED evo G6 (2026)",
 "bb": 1999.99,
-"ours": 1899.99,
+"ours": 1974.99,
 "img": "OLED97G6",
 "details": [
 "LG OLED evo G6 with Brightness Booster",
@@ -563,7 +563,7 @@
 "tech": "OLED",
 "series": "OLED evo - model to confirm",
 "bb": 1999.99,
-"ours": 1899.99,
+"ours": 1949.99,
 "img": "OLED83C6",
 "details": [
 "LG OLED evo C6: over 8.3 million self-lit pixels",
@@ -669,7 +669,7 @@
 "tech": "OLED",
 "series": "S90H OLED (2026)",
 "bb": 899.99,
-"ours": 874.99,
+"ours": 899.99,
 "img": "QN42S90HAEXZA_006_Front2_Graphite_Black",
 "details": [
 "Samsung OLED with Glare Free technology",
@@ -781,7 +781,7 @@
 "tech": "OLED",
 "series": "S90H OLED (2026)",
 "bb": 1199.99,
-"ours": 1149.99,
+"ours": 1174.99,
 "img": "QN42S90HAEXZA_006_Front2_Graphite_Black",
 "details": [
 "Samsung OLED with Glare Free technology",
@@ -845,7 +845,7 @@
 "tech": "OLED",
 "series": "S90H OLED (2026)",
 "bb": 1399.99,
-"ours": 1349.99,
+"ours": 1374.99,
 "img": "QN42S90HAEXZA_006_Front2_Graphite_Black",
 "details": [
 "Samsung OLED with Glare Free technology",
@@ -877,7 +877,7 @@
 "tech": "Mini-LED",
 "series": "QN80H Neo QLED (2026)",
 "bb": 1299.99,
-"ours": 1274.99,
+"ours": 1299.99,
 "img": "QN75QN80HAFXZA_006_Front2_Titan-Black_1600x1200",
 "details": [
 "Neo QLED with Quantum Mini LED full-array backlight",
@@ -909,7 +909,7 @@
 "tech": "OLED",
 "series": "S90H OLED (2026)",
 "bb": 1899.99,
-"ours": 1799.99,
+"ours": 1899.99,
 "img": "QN42S90HAEXZA_006_Front2_Graphite_Black",
 "details": [
 "Samsung OLED with Glare Free technology",
@@ -941,7 +941,7 @@
 "tech": "OLED",
 "series": "S90H OLED (2026)",
 "bb": 3299.99,
-"ours": 3099.99,
+"ours": 3199.99,
 "img": "QN42S90HAEXZA_006_Front2_Graphite_Black",
 "details": [
 "Samsung OLED with Glare Free technology",
@@ -973,7 +973,7 @@
 "tech": "Mini-LED",
 "series": "QN80H Neo QLED (2026)",
 "bb": 1799.99,
-"ours": 1749.99,
+"ours": 1774.99,
 "img": "QN75QN80HAFXZA_006_Front2_Titan-Black_1600x1200",
 "details": [
 "Neo QLED with Quantum Mini LED full-array backlight",
@@ -1140,7 +1140,7 @@
 "tech": "Mini-LED",
 "series": "QM7L SQD-Mini LED (2026)",
 "bb": 1999.99,
-"ours": 1949.99,
+"ours": 1999.99,
 "img": "QM7L",
 "details": [
 "TCL SQD-Mini LED (2026) with precise local dimming",
@@ -1157,7 +1157,7 @@
 "tech": "Mini-LED",
 "series": "M90H Mini LED",
 "bb": 1799.99,
-"ours": 1774.99,
+"ours": 1799.99,
 "img": "M80H",
 "details": [
 "Big-screen 4K Mini LED",
@@ -1569,7 +1569,7 @@
 "tech": "RGB",
 "series": "BRAVIA 7 II True RGB",
 "bb": 1599.99,
-"ours": 1574.99,
+"ours": 1549.99,
 "src": "Crutchfield",
 "img": "BRAVIA7II",
 "details": [
@@ -1700,7 +1700,7 @@
 "tech": "RGB",
 "series": "RGB Mini LED",
 "bb": 17999.99,
-"ours": 17799.99,
+"ours": 17999.99,
 "img": "RM9L",
 "details": [
 "TCL RGB Mini LED flagship",
@@ -2126,7 +2126,7 @@
 "tech": "RGB",
 "series": "Micro RGB R85H (2026)",
 "bb": 9999.99,
-"ours": 9799.99,
+"ours": 9899.99,
 "img": "MRN115MR95F",
 "details": [
 "Samsung Micro RGB: separate red, green and blue micro LEDs light the screen",
@@ -2142,7 +2142,7 @@
 "tech": "Art",
 "series": "The Frame Pro (Neo QLED, 2026)",
 "bb": 999.99,
-"ours": 974.99,
+"ours": 999.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2210,7 +2210,7 @@
 "tech": "Art",
 "series": "The Frame Pro (Neo QLED, 2026)",
 "bb": 1421.99,
-"ours": 1396.99,
+"ours": 1371.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2244,7 +2244,7 @@
 "tech": "Art",
 "series": "The Frame LS03HE (2026)",
 "bb": 1499.99,
-"ours": 1449.99,
+"ours": 1399.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2414,7 +2414,7 @@
 "tech": "Art",
 "series": "A300W NXTVISION QLED art TV (2024)",
 "bb": 1709.99,
-"ours": 1509.99,
+"ours": 1609.99,
 "img": "A300",
 "details": [
 "TCL NXTVISION art TV with matte, low-glare screen",
@@ -2448,7 +2448,7 @@
 "tech": "Art",
 "series": "A400U Designer Series QD-Mini LED art TV (2026)",
 "bb": 1599.99,
-"ours": 1574.99,
+"ours": 1599.99,
 "img": "A400",
 "details": [
 "TCL A400U Designer Series art TV (2026)",
@@ -2515,7 +2515,7 @@
 "tech": "Mini-LED",
 "series": "SQD-Mini LED",
 "bb": 1399.99,
-"ours": 1374.99,
+"ours": 1399.99,
 "img": "98QM8K",
 "details": [
 "TCL SQD-Mini LED flagship-class picture (2026)",
@@ -2549,7 +2549,7 @@
 "tech": "RGB",
 "series": "RGB Mini LED",
 "bb": 3999.99,
-"ours": 3799.99,
+"ours": 3999.99,
 "img": "RM9L",
 "details": [
 "TCL RGB Mini LED flagship",
@@ -2565,7 +2565,7 @@
 "tech": "Mini-LED",
 "series": "SQD-Mini LED",
 "bb": 2999.99,
-"ours": 2899.99,
+"ours": 2999.99,
 "img": "98QM8K",
 "details": [
 "TCL SQD-Mini LED flagship-class picture (2026)",
@@ -2582,7 +2582,7 @@
 "tech": "RGB",
 "series": "RGB Mini LED",
 "bb": 5999.99,
-"ours": 5799.99,
+"ours": 5974.99,
 "img": "RM9L",
 "details": [
 "TCL RGB Mini LED flagship",
