@@ -455,7 +455,7 @@
 "tech": "OLED",
 "series": "OLED evo C6 (2026)",
 "bb": 999.99,
-"ours": 974.99,
+"ours": 999.99,
 "img": "OLED83C6",
 "details": [
 "LG OLED evo C6: over 8.3 million self-lit pixels",
@@ -491,7 +491,7 @@
 "tech": "OLED",
 "series": "OLED evo C6 (2026)",
 "bb": 1199.99,
-"ours": 1149.99,
+"ours": 1174.99,
 "img": "OLED83C6",
 "details": [
 "LG OLED evo C6: over 8.3 million self-lit pixels",
@@ -545,7 +545,7 @@
 "tech": "OLED",
 "series": "OLED evo G6 (2026)",
 "bb": 1999.99,
-"ours": 1974.99,
+"ours": 1999.99,
 "img": "OLED97G6",
 "details": [
 "LG OLED evo G6 with Brightness Booster",
@@ -617,7 +617,7 @@
 "tech": "OLED",
 "series": "OLED evo C6 (2026)",
 "bb": 3299.99,
-"ours": 3099.99,
+"ours": 3199.99,
 "img": "OLED83C6",
 "details": [
 "LG OLED evo C6: over 8.3 million self-lit pixels",
@@ -1552,7 +1552,7 @@
 "tech": "RGB",
 "series": "BRAVIA 7 II PRO True RGB (3-yr warranty)",
 "bb": 1799.99,
-"ours": 1774.99,
+"ours": 1749.99,
 "src": "Crutchfield",
 "img": "BRAVIA7II",
 "details": [
@@ -1979,7 +1979,7 @@
 "tech": "OLED",
 "series": "BRAVIA 8 II QD-OLED",
 "bb": 2199.99,
-"ours": 2099.99,
+"ours": 2174.99,
 "img": "XR80M2",
 "details": [
 "Sony BRAVIA 8 II QD-OLED",
@@ -1996,7 +1996,7 @@
 "tech": "OLED",
 "series": "BRAVIA 8 II QD-OLED (2025)",
 "bb": 1799.99,
-"ours": 1774.99,
+"ours": 1799.99,
 "img": "XR80M2",
 "details": [
 "Sony BRAVIA 8 II QD-OLED",
@@ -2193,7 +2193,7 @@
 "tech": "Art",
 "series": "The Frame LS03HE (2026)",
 "bb": 999.99,
-"ours": 974.99,
+"ours": 999.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2414,7 +2414,7 @@
 "tech": "Art",
 "series": "A300W NXTVISION QLED art TV (2024)",
 "bb": 1709.99,
-"ours": 1609.99,
+"ours": 1509.99,
 "img": "A300",
 "details": [
 "TCL NXTVISION art TV with matte, low-glare screen",
@@ -2614,7 +2614,7 @@
 "tech": "RGB",
 "series": "Micro RGB R85H (2026)",
 "bb": 1499.99,
-"ours": 1499.99,
+"ours": 1474.99,
 "img": "MRN115MR95F",
 "details": [
 "Samsung Micro RGB: separate red, green and blue micro LEDs light the screen",
