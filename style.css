@@ -42,6 +42,8 @@ html,body{background:#0E1012}
 #dss-tv details ul{margin:6px 0 0;padding-left:18px;color:var(--fg);font-size:13.5px;line-height:1.5}
 #dss-tv details li{margin:3px 0}
 #dss-tv details li::marker{color:var(--accent)}
+#dss-tv .notice{margin:0;padding:12px 14px;border:1px solid var(--accent);border-radius:8px;background:var(--panel);color:var(--fg);font-size:14px}
+#dss-tv .notice[hidden]{display:none}
 #dss-tv .empty{color:var(--muted);padding:40px 0;text-align:center}
 #dss-tv .fine{color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding-top:16px;margin:0}
 #dss-tv .fine a{color:var(--accent)}
