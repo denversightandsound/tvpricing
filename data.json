@@ -1,5 +1,5 @@
 {
-"checked": "Nov 30, 2026",
+"checked": "Dec 16, 2026",
 "tvs": [
 {
 "brand": "Sony",
@@ -57,8 +57,8 @@
 "size": 85,
 "tech": "Outdoor",
 "series": "The Terrace Partial Sun outdoor QLED",
-"bb": 9999.99,
-"ours": 9799.99,
+"bb": 9797.99,
+"ours": 9597.99,
 "img": "QN85LST7CA",
 "details": [
 "Outdoor TV for shaded or partly shaded spaces",
@@ -226,8 +226,8 @@
 "size": 65,
 "tech": "Mini-LED",
 "series": "BRAVIA 5 Mini LED",
-"bb": 1299.99,
-"ours": 1274.99,
+"bb": 1298,
+"ours": 1273,
 "img": "K98XR50",
 "details": [
 "BRAVIA 5 Mini LED with XR Backlight Master Drive",
@@ -243,8 +243,8 @@
 "size": 55,
 "tech": "Mini-LED",
 "series": "BRAVIA 5 Mini LED",
-"bb": 1099.99,
-"ours": 1099.99,
+"bb": 1098,
+"ours": 1098,
 "img": "K98XR50",
 "details": [
 "BRAVIA 5 Mini LED with XR Backlight Master Drive",
@@ -420,8 +420,8 @@
 "size": 100,
 "tech": "Mini-LED",
 "series": "QNED evo QNED84B Mini LED (2026)",
-"bb": 2799.99,
-"ours": 2599.99,
+"bb": 2739.99,
+"ours": 2539.99,
 "img": "55QNED84",
 "details": [
 "QNED evo Mini LED with Dynamic QNED Color Pro",
@@ -437,8 +437,8 @@
 "size": 55,
 "tech": "Mini-LED",
 "series": "QNED evo QNED84B Mini LED (2026)",
-"bb": 479.99,
-"ours": 479.99,
+"bb": 549.99,
+"ours": 549.99,
 "img": "55QNED84",
 "details": [
 "QNED evo Mini LED with Dynamic QNED Color Pro",
@@ -668,8 +668,8 @@
 "size": 42,
 "tech": "OLED",
 "series": "S90H OLED (2026)",
-"bb": 899.99,
-"ours": 899.99,
+"bb": 987.99,
+"ours": 962.99,
 "img": "QN42S90HAEXZA_006_Front2_Graphite_Black",
 "details": [
 "Samsung OLED with Glare Free technology",
@@ -748,8 +748,8 @@
 "size": 55,
 "tech": "Mini-LED",
 "series": "QN80H Neo QLED (2026)",
-"bb": 899.99,
-"ours": 874.99,
+"bb": 897.99,
+"ours": 872.99,
 "img": "QN75QN80HAFXZA_006_Front2_Titan-Black_1600x1200",
 "details": [
 "Neo QLED with Quantum Mini LED full-array backlight",
@@ -780,8 +780,8 @@
 "size": 55,
 "tech": "OLED",
 "series": "S90H OLED (2026)",
-"bb": 1199.99,
-"ours": 1174.99,
+"bb": 1399.99,
+"ours": 1299.99,
 "img": "QN42S90HAEXZA_006_Front2_Graphite_Black",
 "details": [
 "Samsung OLED with Glare Free technology",
@@ -812,8 +812,8 @@
 "size": 65,
 "tech": "Mini-LED",
 "series": "QN80H Neo QLED (2026)",
-"bb": 999.99,
-"ours": 974.99,
+"bb": 997.99,
+"ours": 972.99,
 "img": "QN75QN80HAFXZA_006_Front2_Titan-Black_1600x1200",
 "details": [
 "Neo QLED with Quantum Mini LED full-array backlight",
@@ -876,8 +876,8 @@
 "size": 75,
 "tech": "Mini-LED",
 "series": "QN80H Neo QLED (2026)",
-"bb": 1299.99,
-"ours": 1299.99,
+"bb": 1297.99,
+"ours": 1297.99,
 "img": "QN75QN80HAFXZA_006_Front2_Titan-Black_1600x1200",
 "details": [
 "Neo QLED with Quantum Mini LED full-array backlight",
@@ -908,8 +908,8 @@
 "size": 77,
 "tech": "OLED",
 "series": "S90H OLED (2026)",
-"bb": 1899.99,
-"ours": 1899.99,
+"bb": 2499.99,
+"ours": 2299.99,
 "img": "QN42S90HAEXZA_006_Front2_Graphite_Black",
 "details": [
 "Samsung OLED with Glare Free technology",
@@ -1188,8 +1188,8 @@
 "size": 50,
 "tech": "Mini-LED",
 "series": "M70H Mini LED (2026)",
-"bb": 279.99,
-"ours": 279.99,
+"bb": 299.99,
+"ours": 299.99,
 "img": "M80H",
 "details": [
 "4K Mini LED backlight",
@@ -1484,8 +1484,8 @@
 "size": 75,
 "tech": "RGB",
 "series": "BRAVIA 7 II True RGB",
-"bb": 2299.99,
-"ours": 2099.99,
+"bb": 1999.99,
+"ours": 1949.99,
 "src": "Crutchfield",
 "img": "BRAVIA7II",
 "details": [
@@ -1568,8 +1568,8 @@
 "size": 65,
 "tech": "RGB",
 "series": "BRAVIA 7 II True RGB",
-"bb": 1599.99,
-"ours": 1549.99,
+"bb": 1499.99,
+"ours": 1474.99,
 "src": "Crutchfield",
 "img": "BRAVIA7II",
 "details": [
@@ -1601,8 +1601,8 @@
 "size": 50,
 "tech": "RGB",
 "series": "BRAVIA 7 II True RGB",
-"bb": 1299.99,
-"ours": 1199.99,
+"bb": 1099.99,
+"ours": 1074.99,
 "src": "Crutchfield",
 "img": "BRAVIA7II",
 "details": [
@@ -1699,8 +1699,8 @@
 "size": 115,
 "tech": "RGB",
 "series": "RGB Mini LED",
-"bb": 17999.99,
-"ours": 17799.99,
+"bb": 19999.99,
+"ours": 19799.99,
 "img": "RM9L",
 "details": [
 "TCL RGB Mini LED flagship",
@@ -1780,8 +1780,8 @@
 "size": 77,
 "tech": "OLED",
 "series": "A60 OLED (2026)",
-"bb": 1799.99,
-"ours": 1699.99,
+"bb": 1599.99,
+"ours": 1574.99,
 "src": "Crutchfield",
 "img": "A60",
 "details": [
@@ -1847,8 +1847,8 @@
 "size": 32,
 "tech": "Art",
 "series": "The Frame",
-"bb": 549.99,
-"ours": 524.99,
+"bb": 599.99,
+"ours": 574.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -1914,8 +1914,8 @@
 "size": 75,
 "tech": "Outdoor",
 "series": "The Terrace Partial Sun outdoor Neo QLED",
-"bb": 6499.99,
-"ours": 6299.99,
+"bb": 6297.99,
+"ours": 6097.99,
 "img": "QN85LST7CA",
 "details": [
 "Outdoor TV for shaded or partly shaded spaces",
@@ -1978,8 +1978,8 @@
 "size": 65,
 "tech": "OLED",
 "series": "BRAVIA 8 II QD-OLED",
-"bb": 2199.99,
-"ours": 2174.99,
+"bb": 2399.99,
+"ours": 2299.99,
 "img": "XR80M2",
 "details": [
 "Sony BRAVIA 8 II QD-OLED",
@@ -1995,8 +1995,8 @@
 "size": 55,
 "tech": "OLED",
 "series": "BRAVIA 8 II QD-OLED (2025)",
-"bb": 1799.99,
-"ours": 1799.99,
+"bb": 1999.99,
+"ours": 1949.99,
 "img": "XR80M2",
 "details": [
 "Sony BRAVIA 8 II QD-OLED",
@@ -2012,8 +2012,8 @@
 "size": 77,
 "tech": "Art",
 "series": "OLED evo Wallpaper TV",
-"bb": 3699.99,
-"ours": 3499.99,
+"bb": 3499.99,
+"ours": 3299.99,
 "img": "W6",
 "details": [
 "LG OLED evo Wallpaper TV: ultra-thin, mounts flush to the wall",
@@ -2141,8 +2141,8 @@
 "size": 55,
 "tech": "Art",
 "series": "The Frame Pro (Neo QLED, 2026)",
-"bb": 999.99,
-"ours": 999.99,
+"bb": 1299.99,
+"ours": 1199.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2158,8 +2158,8 @@
 "size": 55,
 "tech": "Art",
 "series": "The Frame",
-"bb": 781.99,
-"ours": 781.99,
+"bb": 999.99,
+"ours": 949.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2192,8 +2192,8 @@
 "size": 65,
 "tech": "Art",
 "series": "The Frame LS03HE (2026)",
-"bb": 999.99,
-"ours": 999.99,
+"bb": 1197.99,
+"ours": 1147.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2209,8 +2209,8 @@
 "size": 65,
 "tech": "Art",
 "series": "The Frame Pro (Neo QLED, 2026)",
-"bb": 1421.99,
-"ours": 1396.99,
+"bb": 1597.99,
+"ours": 1497.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2243,8 +2243,8 @@
 "size": 75,
 "tech": "Art",
 "series": "The Frame LS03HE (2026)",
-"bb": 1499.99,
-"ours": 1399.99,
+"bb": 1599.99,
+"ours": 1499.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2260,8 +2260,8 @@
 "size": 75,
 "tech": "Art",
 "series": "The Frame Pro (Neo QLED, 2026)",
-"bb": 1999.99,
-"ours": 1899.99,
+"bb": 2199.99,
+"ours": 1999.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2311,8 +2311,8 @@
 "size": 85,
 "tech": "Art",
 "series": "The Frame LS03HE (2026)",
-"bb": 2299.99,
-"ours": 2199.99,
+"bb": 2499.99,
+"ours": 2299.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2328,8 +2328,8 @@
 "size": 85,
 "tech": "Art",
 "series": "The Frame Pro (Neo QLED, 2026)",
-"bb": 2999.99,
-"ours": 2799.99,
+"bb": 3299.99,
+"ours": 3099.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2345,8 +2345,8 @@
 "size": 98,
 "tech": "Art",
 "series": "The Frame LS03HE (2026)",
-"bb": 3499.99,
-"ours": 3299.99,
+"bb": 3799.99,
+"ours": 3599.99,
 "img": "LS03",
 "details": [
 "Samsung The Frame: looks like framed art when off",
@@ -2396,8 +2396,8 @@
 "size": 65,
 "tech": "Art",
 "series": "A300W NXTVISION QLED art TV (2024)",
-"bb": 799.99,
-"ours": 799.99,
+"bb": 779.99,
+"ours": 779.99,
 "img": "A300",
 "details": [
 "TCL NXTVISION art TV with matte, low-glare screen",
@@ -2413,8 +2413,8 @@
 "size": 75,
 "tech": "Art",
 "series": "A300W NXTVISION QLED art TV (2024)",
-"bb": 1709.99,
-"ours": 1509.99,
+"bb": 1097.99,
+"ours": 1072.99,
 "img": "A300",
 "details": [
 "TCL NXTVISION art TV with matte, low-glare screen",
@@ -2464,8 +2464,8 @@
 "size": 83,
 "tech": "Art",
 "series": "OLED evo Wallpaper TV",
-"bb": 5299.99,
-"ours": 5099.99,
+"bb": 4999.99,
+"ours": 4799.99,
 "img": "W6",
 "details": [
 "LG OLED evo Wallpaper TV: ultra-thin, mounts flush to the wall",
@@ -2531,8 +2531,8 @@
 "size": 85,
 "tech": "Mini-LED",
 "series": "SQD-Mini LED",
-"bb": 2299.99,
-"ours": 2199.99,
+"bb": 1999.99,
+"ours": 1974.99,
 "img": "98QM8K",
 "details": [
 "TCL SQD-Mini LED flagship-class picture (2026)",
@@ -2548,8 +2548,8 @@
 "size": 85,
 "tech": "RGB",
 "series": "RGB Mini LED",
-"bb": 3999.99,
-"ours": 3799.99,
+"bb": 3499.99,
+"ours": 3399.99,
 "img": "RM9L",
 "details": [
 "TCL RGB Mini LED flagship",
@@ -2696,6 +2696,15 @@
 "Customizable bezels (sold separately)",
 "Samsung Vision AI with Tizen"
 ]
+},
+{
+"brand": "Sony",
+"model": "K75S30",
+"size": 75,
+"tech": "LED",
+"series": "BRAVIA 3 LED",
+"bb": 1284.99,
+"ours": 1184.99
 }
 ]
 }
