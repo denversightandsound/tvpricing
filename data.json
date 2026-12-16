@@ -2413,8 +2413,8 @@
 "size": 75,
 "tech": "Art",
 "series": "A300W NXTVISION QLED art TV (2024)",
-"bb": 1097.99,
-"ours": 1072.99,
+"bb": 1199.99,
+"ours": 1149.99,
 "img": "A300",
 "details": [
 "TCL NXTVISION art TV with matte, low-glare screen",
@@ -2648,7 +2648,8 @@
 "series": "Veranda 4 Full Shade 4K Smart",
 "bb": 2398.95,
 "ours": 2298.95,
-"src": "SunBrite"
+"src": "SunBrite",
+"img": "SB-V4"
 },
 {
 "brand": "SunBrite",
@@ -2658,7 +2659,8 @@
 "series": "Veranda 4 Full Shade 4K Smart",
 "bb": 3198.95,
 "ours": 2998.95,
-"src": "SunBrite"
+"src": "SunBrite",
+"img": "SB-V4"
 },
 {
 "brand": "SunBrite",
@@ -2668,7 +2670,8 @@
 "series": "Solis Full Sun 4K Smart",
 "bb": 2998.95,
 "ours": 2798.95,
-"src": "SunBrite"
+"src": "SunBrite",
+"img": "SB-FS"
 },
 {
 "brand": "SunBrite",
@@ -2678,7 +2681,8 @@
 "series": "Solis Full Sun 4K Smart",
 "bb": 3998.95,
 "ours": 3798.95,
-"src": "SunBrite"
+"src": "SunBrite",
+"img": "SB-FS"
 },
 {
 "brand": "Samsung",
@@ -2704,7 +2708,8 @@
 "tech": "LED",
 "series": "BRAVIA 3 LED",
 "bb": 1284.99,
-"ours": 1184.99
+"ours": 1184.99,
+"img": "K43S30"
 }
 ]
 }
