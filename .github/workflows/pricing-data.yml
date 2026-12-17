@@ -1,0 +1,31 @@
+name: Pricing data
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# The scraper's git push is not rejected. This check only fails the status.
+# A good push still goes out through GitHub Pages. A bad data.json does not
+# move the last-good branch, and the page keeps that older catalog.
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject a malformed or implausible price file
+        run: node scripts/validate-data.js && node scripts/validate-data.js --self-test
+
+  remember-last-good:
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Point last-good at this commit
+        continue-on-error: true
+        run: git push origin HEAD:last-good
