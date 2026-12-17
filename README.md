@@ -1,9 +1,10 @@
 # DS&S client TV pricing
 
-Client-facing TV prices and photos for Denver Sight and Sound, loaded by the password-protected page on denversightandsound.com. No dealer costs are stored here.
+Client TV prices and photos for Denver Sight and Sound. No dealer costs are stored here.
 
-- `data.json`: current client prices (updated weekly). This is the file the scraper should edit.
-- `data.good.json`: a spare copy of the catalog, used only if `data.json` fails the check and the `last-good` branch can't be reached. The scraper should leave this file alone.
+- `data.json`: the file Skat updates. Commits go straight to `main`.
+- `data.good.json`: spare copy kept in git for the current site. The Cloudflare deploy replaces the copy it publishes with the `data.json` that just passed the check. Skat should not edit this file.
 - `img/`: product photos
+- `docs/private-board.md`: Troy's cutover to Cloudflare Access. Nothing there is live until those steps are done.
 
-A push to `main` is still accepted either way. GitHub Actions checks `data.json`. A good file is published by GitHub Pages as it is today, and the check also points the `last-good` branch at that commit. A file that fails the check does not move `last-good`. The page then keeps the last accepted catalog and says what was wrong, instead of replacing the board with a "loading slowly" message.
+A push to `main` is still accepted either way. GitHub Actions checks `data.json` first. A good file may deploy to Cloudflare Pages. A bad file does not deploy, and the last Cloudflare deployment stays up. Until the cutover in `docs/private-board.md`, GitHub Pages still publishes `main` and the prices are still public.

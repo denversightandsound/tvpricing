@@ -1,0 +1,5 @@
+# Direct Upload project. Do not connect this GitHub repo in the Pages "Git" setup.
+# The GitHub Action deploys only after data.json passes the check.
+name = "dss-tv-pricing"
+pages_build_output_dir = "_site"
+compatibility_date = "2026-12-17"
