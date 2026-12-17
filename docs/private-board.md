@@ -2,7 +2,7 @@
 
 Nothing in this file turns the board private by itself. The site stays on the public GitHub Pages address until Troy finishes the checklist below. Do the steps in order. The old address keeps working until step 8, so clients are not left without a page.
 
-The new address is `https://pricing.denversightandsound.com`. The Cloudflare project name is `dss-tv-pricing`, which also creates `https://dss-tv-pricing.pages.dev`. Both have to sit behind Cloudflare Access. A `pages.dev` address that is not behind Access shows the prices to anyone.
+The new address is `https://clientstore.denversightandsound.com`. The Cloudflare project name is `dss-tv-pricing`, which also creates `https://dss-tv-pricing.pages.dev`. Both have to sit behind Cloudflare Access. A `pages.dev` address that is not behind Access shows the prices to anyone.
 
 Skat keeps committing `data.json` straight to `main`. After this change is on `main`, a good commit is eligible for Cloudflare. A bad `data.json` fails the Pricing data check and Cloudflare keeps the previous deployment.
 
@@ -22,11 +22,11 @@ Create the Pages project with **Direct Upload**. Do not use the "Connect to Git"
 ## 2. Add the custom domain, then wait for the certificate
 
 1. Open the `dss-tv-pricing` project, then **Custom domains**, then **Set up a custom domain**.
-2. Enter `pricing.denversightandsound.com`.
-3. Because `denversightandsound.com` is already on this Cloudflare account, accept the DNS record Cloudflare offers. It should be a CNAME for `pricing` pointing at `dss-tv-pricing.pages.dev`. Do not add a second, conflicting record.
+2. Enter `clientstore.denversightandsound.com`.
+3. Because `denversightandsound.com` is already on this Cloudflare account, accept the DNS record Cloudflare offers. It should be a CNAME for `clientstore` pointing at `dss-tv-pricing.pages.dev`. Do not add a second, conflicting record.
 4. Wait until the domain shows as **Active** and the certificate is issued.
 
-Add this domain before you put Access on it. Cloudflare cannot attach a Pages custom domain to a hostname that already has an Access policy. If the certificate seems stuck, Access may be blocking `http://pricing.denversightandsound.com/.well-known/acme-challenge/`. Finish the certificate first.
+Add this domain before you put Access on it. Cloudflare cannot attach a Pages custom domain to a hostname that already has an Access policy. If the certificate seems stuck, Access may be blocking `http://clientstore.denversightandsound.com/.well-known/acme-challenge/`. Finish the certificate first.
 
 ## 3. Turn on Cloudflare Access
 
@@ -73,7 +73,7 @@ Remove any default rule that allows everyone in the organization, or anyone with
 
 1. **Access** > **Applications** > **Create new application** > **Self-hosted**.
 2. Name it `DS&S TV pricing`.
-3. Public hostname: `pricing.denversightandsound.com`. Pick the domain from the dropdown. Leave the path empty so the whole site is covered, including `data.json` and the photos.
+3. Public hostname: `clientstore.denversightandsound.com`. Pick the domain from the dropdown. Leave the path empty so the whole site is covered, including `data.json` and the photos.
 4. Use the same Allow policy: group `TV pricing clients`, session duration 7 days.
 5. Create the application.
 
@@ -103,12 +103,12 @@ Until those two secrets exist, the deploy step skips and the board stays on GitH
 ## 5. Publish this change, then prove the lock
 
 1. Merge the pull request that added this guide. The next push to `main` runs **Pricing data**. The validate job must pass. The deploy job then uploads the site.
-2. Open a private browser window to `https://pricing.denversightandsound.com`. You should get an email PIN page before any TV or price. Sign in with your allow-listed email and confirm the board loads.
+2. Open a private browser window to `https://clientstore.denversightandsound.com`. You should get an email PIN page before any TV or price. Sign in with your allow-listed email and confirm the board loads.
 3. In the same private window, open `https://dss-tv-pricing.pages.dev` and a made-up preview name such as `https://preview.dss-tv-pricing.pages.dev`. Each one should ask for a PIN before showing prices.
 4. From a terminal, this must not print a TV price. A login redirect or a Cloudflare Access block is the right result:
 
    ```
-   curl -sI https://pricing.denversightandsound.com/data.json
+   curl -sI https://clientstore.denversightandsound.com/data.json
    curl -sI https://dss-tv-pricing.pages.dev/data.json
    ```
 
@@ -116,7 +116,7 @@ Until those two secrets exist, the deploy step skips and the board stays on GitH
 
 ## 6. Point the old client page at the new address
 
-`https://denversightandsound.com/tv-pricing-clients/` is the page clients already have. After step 5 succeeds, edit that WordPress page so it sends people to `https://pricing.denversightandsound.com`. A redirect is enough. Remove the pasted pricing widget so the WordPress page is not a second copy of the prices.
+`https://denversightandsound.com/tv-pricing-clients/` is the page clients already have. After step 5 succeeds, edit that WordPress page so it sends people to `https://clientstore.denversightandsound.com`. A redirect is enough. Remove the pasted pricing widget so the WordPress page is not a second copy of the prices.
 
 The old GitHub Pages address still works during this edit, so the change is not a blackout. Tell clients the new bookmark after you have signed in yourself and seen the board.
 
