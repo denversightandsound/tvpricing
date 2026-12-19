@@ -5,9 +5,10 @@ on:
   push:
     branches: [main]
 
-# The scraper's git push is not rejected. This check only fails the status.
-# A good push still goes out through GitHub Pages. A bad data.json does not
-# move the last-good branch, and the page keeps that older catalog.
+# Skat's git push to main is never rejected. This check fails the status when
+# data.json is unusable. Cloudflare receives a new deployment only after the
+# check passes, so a bad push leaves the last live deployment in place.
+# GitHub Pages still publishes main until Troy turns it off during cutover.
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -17,15 +18,38 @@ jobs:
       - uses: actions/checkout@v4
       - name: Reject a malformed or implausible price file
         run: node scripts/validate-data.js && node scripts/validate-data.js --self-test
+      - name: Stage the site and refuse public GitHub price URLs
+        run: sh scripts/stage-site.sh
 
-  remember-last-good:
+  deploy:
     needs: validate
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
+      deployments: write
     steps:
       - uses: actions/checkout@v4
-      - name: Point last-good at this commit
-        continue-on-error: true
-        run: git push origin HEAD:last-good
+      - name: Stage the site
+        run: sh scripts/stage-site.sh
+      - name: See if Cloudflare credentials are configured
+        id: creds
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "Cloudflare secrets are not set yet. Skipping deploy."
+            echo "The live board stays on its current host until Troy finishes the cutover in docs/private-board.md."
+          fi
+      - name: Deploy to Cloudflare Pages
+        if: steps.creds.outputs.ready == 'true'
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy _site --project-name=dss-tv-pricing --branch=main --commit-dirty=true
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}

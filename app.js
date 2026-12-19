@@ -6,8 +6,7 @@ var l=document.createElement('link');l.rel='icon';l.type='image/svg+xml';l.href=
 var host=document.getElementById('dss-tv');if(!host)return;
 host.innerHTML="\n<div class=\"in\">\n  <div>\n    <p class=\"eyebrow\">Denver Sight and Sound \u00b7 Client pricing</p>\n    <h2>DS&amp;S TV Pricing</h2>\n    <p class=\"lede\">Check out our prices compared to the big box stores! We try to beat or match all authorized dealers. If you see better pricing, share the link and we can see what we can do!</p>\n    <p class=\"lede\" style=\"margin-top:12px\">We strive to get you the best tech at the best prices!</p>\n    <p class=\"lede\" style=\"margin-top:12px;font-style:italic\">Call us to confirm pricing and inventory.</p>\n  </div>\n  <div class=\"controls\">\n    <div class=\"grp\"><span class=\"lbl\">Brand</span><div class=\"chips\" data-f=\"brand\"></div></div>\n    <div class=\"grp\"><span class=\"lbl\">Type</span><div class=\"chips\" data-f=\"tech\"></div></div>\n    <div class=\"grp\"><label class=\"lbl\" for=\"dss-size\">Size</label>\n      <select id=\"dss-size\"><option value=\"\">All sizes</option><option value=\"0-50\">50\" and under</option><option value=\"51-55\">55\"</option><option value=\"56-65\">65\"</option><option value=\"66-77\">75\" and 77\"</option><option value=\"78-85\">83\" and 85\"</option><option value=\"86-999\">97\" and up</option></select></div>\n    <div class=\"grp\"><label class=\"lbl\" for=\"dss-sort\">Sort</label>\n      <select id=\"dss-sort\"><option value=\"size-asc\">Size: small to large</option><option value=\"size-desc\">Size: large to small</option><option value=\"price-asc\">Price: low to high</option><option value=\"price-desc\">Price: high to low</option><option value=\"save-desc\">Biggest savings</option></select></div>\n    <span class=\"count\" id=\"dss-count\" aria-live=\"polite\"></span>\n  </div>\n  <p class=\"notice\" id=\"dss-notice\" hidden></p>\n  <div class=\"grid\" id=\"dss-grid\"><div class=\"empty\">Loading current pricing\u2026</div></div>\n  <p class=\"fine\">Retail prices checked <span id=\"dss-checked\">recently</span> and may change. Pricing is for Denver Sight and Sound clients and subject to availability. Questions? Call <a href=\"tel:3032091038\">303-209-1038</a>.</p>\n</div>";
 
-var BASE="https://denversightandsound.github.io/tvpricing/";
-var LAST_GOOD="https://raw.githubusercontent.com/denversightandsound/tvpricing/last-good/data.json";
+var BASE="";
 var STORE="dss-tv-good-v1";
 function readJson(url){return fetch(url,{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})}
 function problems(data){if(typeof dssValidate==="function")return dssValidate(data);if(!data||!Array.isArray(data.tvs)||!data.tvs.length)return["Price file has no TV list."];return []}
@@ -16,21 +15,16 @@ function savedCopy(){try{return JSON.parse(localStorage.getItem(STORE)||"")}catc
 function notice(text){var el=document.getElementById("dss-notice");if(!el)return;el.hidden=!text;el.textContent=text||""}
 function why(err){var msg=err&&err.message?err.message:"";if(!msg||msg==="Failed to fetch")return "the price file didn't load";return msg}
 function useFallback(reason){
-  return readJson(LAST_GOOD+"?v="+Date.now()).then(accept).then(function(data){
-    notice("The latest price update was not used ("+reason+"). Showing the last accepted prices, checked "+(data.checked||"earlier")+".");
+  return readJson("data.good.json?v="+Date.now()).then(accept).then(function(data){
+    notice("The latest price update was not used ("+reason+"). Showing the saved catalog on this site, checked "+(data.checked||"earlier")+".");
     return data;
-  }).catch(function(){
-    return readJson(BASE+"data.good.json?v="+Date.now()).then(accept).then(function(data){
-      notice("The latest price update was not used ("+reason+"). Showing the saved catalog on this site, checked "+(data.checked||"earlier")+".");
-      return data;
-    });
   }).catch(function(){
     var data=savedCopy();
     if(data){try{accept(data);notice("The latest price update was not used ("+reason+"). Showing prices saved on this phone, checked "+(data.checked||"earlier")+".");return data}catch(e){}}
     var err=new Error(reason);err.noFallback=true;throw err;
   });
 }
-readJson(BASE+"data.json?v="+Date.now()).then(accept).catch(function(err){return useFallback(why(err))}).then(function(D){
+readJson("data.json?v="+Date.now()).then(accept).catch(function(err){return useFallback(why(err))}).then(function(D){
 var TVS=D.tvs;
 var ck=document.getElementById("dss-checked");if(ck&&D.checked)ck.textContent=D.checked;
 var root=document.getElementById("dss-tv"),st={brand:"",tech:""};
